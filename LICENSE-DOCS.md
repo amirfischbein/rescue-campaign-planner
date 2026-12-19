@@ -1,0 +1,1 @@
+Written documentation is licensed under Creative Commons Attribution 4.0 International (CC BY 4.0). Attribution: Amir Fischbein, Rescue Campaign Planner. Legal code: https://creativecommons.org/licenses/by/4.0/legalcode. The MIT LICENSE applies to the software and notebook code. No license is offered for third-party names or marks.
