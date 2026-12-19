@@ -1,0 +1,2 @@
+const $=id=>document.getElementById(id), number=id=>Number($(id).value);
+$('sim').addEventListener('submit', e=>{e.preventDefault();const amount=Math.round(number('amount')*100), cap=Math.round(number('cap')*100), {match,total}=simulateMatch(amount,cap);const format=v=>(v/100).toFixed(2);$('result').textContent=`MYR ${format(amount)} fictional gift + MYR ${format(match)} fictional match = MYR ${format(total)} simulated total. No money moved.`;});
